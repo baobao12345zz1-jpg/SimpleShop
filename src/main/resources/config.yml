@@ -1,45 +1,137 @@
-# Cấu hình cửa hàng SimpleShop – toàn bộ nội dung hiển thị có thể chỉnh sửa tại đây.
-# Lưu ý: Không dịch tên các khóa cấu hình và mã vật phẩm Minecraft.
+# SimpleShop – hỗ trợ vật phẩm Minecraft thường và vật phẩm ItemsAdder.
+# Nếu dùng vật phẩm ItemsAdder, khai báo itemsadder-id và bỏ dòng material.
+# ID ItemsAdder có dạng namespace:item_id. Không đổi tên khóa cấu hình.
 
-shop-title: "&8&lCỬA HÀNG BIẾN ĐỘNG GIÁ"
+shop-title: "&8&lCỬA HÀNG NGUYÊN LIỆU NÂNG CẤP"
 shop-size: 27
 
 items:
-  diamond:
-    slot: 11
-    material: DIAMOND
+  da_cuong_hoa:
+    slot: 10
+    itemsadder-id: "baobao_materials:da_cuong_hoa"
     amount: 1
-    name: "&b&lKim Cương"
+    name: "&b&lĐá Cường Hóa"
     base-buy-price: 500.0
-    base-sell-price: 250.0
+    base-sell-price: 200.0
     current-buy-price: 500.0
-    current-sell-price: 250.0
+    current-sell-price: 200.0
     min-price: 100.0
-    max-price: 2000.0
-    price-change: 5.0
+    max-price: 5000.0
+    price-change: 10.0
 
-  golden_apple:
-    slot: 13
-    material: GOLDEN_APPLE
+  quang_ma_thuat:
+    slot: 11
+    itemsadder-id: "baobao_materials:quang_ma_thuat"
     amount: 1
-    name: "&e&lTáo Vàng"
-    base-buy-price: 300.0
-    base-sell-price: 100.0
-    current-buy-price: 300.0
-    current-sell-price: 100.0
-    min-price: 50.0
-    max-price: 1000.0
-    price-change: 3.0
+    name: "&5&lQuặng Ma Thuật"
+    base-buy-price: 800.0
+    base-sell-price: 320.0
+    current-buy-price: 800.0
+    current-sell-price: 320.0
+    min-price: 150.0
+    max-price: 8000.0
+    price-change: 15.0
 
-  iron_ingot:
+  tinh_the_lua:
+    slot: 12
+    itemsadder-id: "baobao_materials:tinh_the_lua"
+    amount: 1
+    name: "&c&lTinh Thể Lửa"
+    base-buy-price: 1000.0
+    base-sell-price: 400.0
+    current-buy-price: 1000.0
+    current-sell-price: 400.0
+    min-price: 200.0
+    max-price: 10000.0
+    price-change: 20.0
+
+  tinh_the_bang:
+    slot: 13
+    itemsadder-id: "baobao_materials:tinh_the_bang"
+    amount: 1
+    name: "&b&lTinh Thể Băng"
+    base-buy-price: 1000.0
+    base-sell-price: 400.0
+    current-buy-price: 1000.0
+    current-sell-price: 400.0
+    min-price: 200.0
+    max-price: 10000.0
+    price-change: 20.0
+
+  loi_sam_set:
+    slot: 14
+    itemsadder-id: "baobao_materials:loi_sam_set"
+    amount: 1
+    name: "&e&lLõi Sấm Sét"
+    base-buy-price: 1500.0
+    base-sell-price: 600.0
+    current-buy-price: 1500.0
+    current-sell-price: 600.0
+    min-price: 300.0
+    max-price: 15000.0
+    price-change: 25.0
+
+  manh_linh_hon:
     slot: 15
-    material: IRON_INGOT
-    amount: 16
-    name: "&f&l16 Thỏi Sắt"
-    base-buy-price: 200.0
-    base-sell-price: 80.0
-    current-buy-price: 200.0
-    current-sell-price: 80.0
-    min-price: 40.0
-    max-price: 800.0
-    price-change: 2.0
+    itemsadder-id: "baobao_materials:manh_linh_hon"
+    amount: 1
+    name: "&d&lMảnh Linh Hồn"
+    base-buy-price: 1800.0
+    base-sell-price: 720.0
+    current-buy-price: 1800.0
+    current-sell-price: 720.0
+    min-price: 350.0
+    max-price: 18000.0
+    price-change: 30.0
+
+  bot_huyen_bi:
+    slot: 16
+    itemsadder-id: "baobao_materials:bot_huyen_bi"
+    amount: 1
+    name: "&d&lBột Huyền Bí"
+    base-buy-price: 2200.0
+    base-sell-price: 880.0
+    current-buy-price: 2200.0
+    current-sell-price: 880.0
+    min-price: 400.0
+    max-price: 22000.0
+    price-change: 35.0
+
+  ngoc_co_dai:
+    slot: 19
+    itemsadder-id: "baobao_materials:ngoc_co_dai"
+    amount: 1
+    name: "&a&lNgọc Cổ Đại"
+    base-buy-price: 3000.0
+    base-sell-price: 1200.0
+    current-buy-price: 3000.0
+    current-sell-price: 1200.0
+    min-price: 500.0
+    max-price: 30000.0
+    price-change: 50.0
+
+  loi_rong:
+    slot: 20
+    itemsadder-id: "baobao_materials:loi_rong"
+    amount: 1
+    name: "&4&lLõi Rồng"
+    base-buy-price: 5000.0
+    base-sell-price: 2000.0
+    current-buy-price: 5000.0
+    current-sell-price: 2000.0
+    min-price: 800.0
+    max-price: 50000.0
+    price-change: 75.0
+
+  da_thuc_tinh:
+    slot: 22
+    itemsadder-id: "baobao_materials:da_thuc_tinh"
+    amount: 1
+    name: "&6&lĐá Thức Tỉnh"
+    base-buy-price: 10000.0
+    base-sell-price: 4000.0
+    current-buy-price: 10000.0
+    current-sell-price: 4000.0
+    min-price: 1500.0
+    max-price: 100000.0
+    price-change: 100.0
