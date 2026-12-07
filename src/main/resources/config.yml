@@ -1,3 +1,6 @@
+# Cấu hình cửa hàng SimpleShop – toàn bộ nội dung hiển thị có thể chỉnh sửa tại đây.
+# Lưu ý: Không dịch tên các khóa cấu hình và mã vật phẩm Minecraft.
+
 shop-title: "&8&lCỬA HÀNG BIẾN ĐỘNG GIÁ"
 shop-size: 27
 
@@ -32,7 +35,7 @@ items:
     slot: 15
     material: IRON_INGOT
     amount: 16
-    name: "&f&l16x Phôi Sắt"
+    name: "&f&l16 Thỏi Sắt"
     base-buy-price: 200.0
     base-sell-price: 80.0
     current-buy-price: 200.0
