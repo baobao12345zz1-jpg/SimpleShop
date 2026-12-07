@@ -1,0 +1,9 @@
+name: SimpleShop
+version: 1.0
+main: com.example.simpleshop.SimpleShop
+api-version: 1.16
+depend: [Vault]
+commands:
+  shop:
+    description: Mở cửa hàng vật phẩm biến động giá
+    usage: /shop [reload|resetprice]

@@ -1,0 +1,42 @@
+shop-title: "&8&lCỬA HÀNG BIẾN ĐỘNG GIÁ"
+shop-size: 27
+
+items:
+  diamond:
+    slot: 11
+    material: DIAMOND
+    amount: 1
+    name: "&b&lKim Cương"
+    base-buy-price: 500.0
+    base-sell-price: 250.0
+    current-buy-price: 500.0
+    current-sell-price: 250.0
+    min-price: 100.0
+    max-price: 2000.0
+    price-change: 5.0
+
+  golden_apple:
+    slot: 13
+    material: GOLDEN_APPLE
+    amount: 1
+    name: "&e&lTáo Vàng"
+    base-buy-price: 300.0
+    base-sell-price: 100.0
+    current-buy-price: 300.0
+    current-sell-price: 100.0
+    min-price: 50.0
+    max-price: 1000.0
+    price-change: 3.0
+
+  iron_ingot:
+    slot: 15
+    material: IRON_INGOT
+    amount: 16
+    name: "&f&l16x Phôi Sắt"
+    base-buy-price: 200.0
+    base-sell-price: 80.0
+    current-buy-price: 200.0
+    current-sell-price: 80.0
+    min-price: 40.0
+    max-price: 800.0
+    price-change: 2.0
