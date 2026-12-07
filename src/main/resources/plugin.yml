@@ -3,7 +3,13 @@ version: 1.0
 main: com.example.simpleshop.SimpleShop
 api-version: 1.16
 depend: [Vault]
+
 commands:
   shop:
-    description: Mở cửa hàng vật phẩm biến động giá
+    description: Mở cửa hàng vật phẩm có giá biến động
     usage: /shop [reload|resetprice]
+
+permissions:
+  simpleshop.admin:
+    description: Cho phép tải lại cấu hình và đặt lại giá cửa hàng
+    default: op
