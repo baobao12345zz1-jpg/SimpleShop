@@ -6,6 +6,8 @@
     <groupId>com.example</groupId>
     <artifactId>SimpleShop</artifactId>
     <version>1.0</version>
+    <name>SimpleShop - Cửa hàng biến động giá</name>
+    <description>Plugin cửa hàng vật phẩm Minecraft với hệ thống giá mua và bán tự điều chỉnh.</description>
 
     <properties>
         <java.version>17</java.version>
