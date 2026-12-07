@@ -1,8 +1,9 @@
 name: SimpleShop
-version: 1.0
+version: 1.1
 main: com.example.simpleshop.SimpleShop
-api-version: 1.16
+api-version: '1.21'
 depend: [Vault]
+softdepend: [ItemsAdder]
 
 commands:
   shop:
