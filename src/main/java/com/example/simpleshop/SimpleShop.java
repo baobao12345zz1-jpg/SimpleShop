@@ -36,7 +36,7 @@ public class SimpleShop extends JavaPlugin implements CommandExecutor, Listener 
         saveDefaultConfig();
         getCommand("shop").setExecutor(this);
         getServer().getPluginManager().registerEvents(this, this);
-        getLogger().info("SimpleShop (Dynamic Pricing) đã bật thành công!");
+        getLogger().info("SimpleShop (Cửa hàng biến động giá) đã khởi động thành công!");
     }
 
     @Override
@@ -135,16 +135,16 @@ public class SimpleShop extends JavaPlugin implements CommandExecutor, Listener 
                     lore.add("");
 
                     if (buyPrice > baseBuy) {
-                        lore.add(color("&7Xu hướng thị trường: &c▲ Đang tăng giá"));
+                        lore.add(color("&7Tình hình thị trường: &c▲ Giá đang tăng"));
                     } else if (buyPrice < baseBuy) {
-                        lore.add(color("&7Xu hướng thị trường: &a▼ Đang giảm giá"));
+                        lore.add(color("&7Tình hình thị trường: &a▼ Giá đang giảm"));
                     } else {
-                        lore.add(color("&7Xu hướng thị trường: &e● Bình ổn"));
+                        lore.add(color("&7Tình hình thị trường: &e● Giá ổn định"));
                     }
 
                     lore.add("");
-                    if (buyPrice >= 0) lore.add(color("&a▸ Chuột trái để MUA: &e" + buyPrice + "$"));
-                    if (sellPrice >= 0) lore.add(color("&c▸ Chuột phải để BÁN: &e" + sellPrice + "$"));
+                    if (buyPrice >= 0) lore.add(color("&a▸ Nhấn chuột trái để MUA: &e" + buyPrice + "$"));
+                    if (sellPrice >= 0) lore.add(color("&c▸ Nhấn chuột phải để BÁN: &e" + sellPrice + "$"));
                     meta.setLore(lore);
                     item.setItemMeta(meta);
                 }
@@ -184,17 +184,17 @@ public class SimpleShop extends JavaPlugin implements CommandExecutor, Listener 
 
                 if (event.getClick() == ClickType.LEFT && buyPrice >= 0) {
                     if (econ.getBalance(player) < buyPrice) {
-                        player.sendMessage(color("&cBạn không đủ tiền! Cần &e" + buyPrice + "$"));
+                        player.sendMessage(color("&cBạn không đủ số dư! Bạn cần &e" + buyPrice + "$"));
                         return;
                     }
                     if (player.getInventory().firstEmpty() == -1) {
-                        player.sendMessage(color("&cTúi đồ của bạn đã đầy!"));
+                        player.sendMessage(color("&cTúi đồ đã đầy! Hãy giải phóng ít nhất một ô trống."));
                         return;
                     }
 
                     econ.withdrawPlayer(player, buyPrice);
                     player.getInventory().addItem(new ItemStack(material, amount));
-                    player.sendMessage(color("&aBạn đã mua &f" + amount + "x " + material.name() + " &avới giá &e" + buyPrice + "$"));
+                    player.sendMessage(color("&aGiao dịch thành công! Bạn đã mua &f" + amount + "x " + material.name() + " &avới giá &e" + buyPrice + "$"));
 
                     double newBuy = round(Math.min(maxPrice, buyPrice + change));
                     double newSell = round(Math.min(maxPrice, sellPrice + change));
@@ -207,13 +207,13 @@ public class SimpleShop extends JavaPlugin implements CommandExecutor, Listener 
                 else if (event.getClick() == ClickType.RIGHT && sellPrice >= 0) {
                     ItemStack itemToSell = new ItemStack(material, amount);
                     if (!player.getInventory().containsAtLeast(itemToSell, amount)) {
-                        player.sendMessage(color("&cBạn không có đủ &f" + amount + "x " + material.name() + " &cđể bán!"));
+                        player.sendMessage(color("&cBạn không có đủ số lượng &f" + amount + "x " + material.name() + " &cđể bán!"));
                         return;
                     }
 
                     player.getInventory().removeItem(itemToSell);
                     econ.depositPlayer(player, sellPrice);
-                    player.sendMessage(color("&aBạn đã bán &f" + amount + "x " + material.name() + " &anhận được &e" + sellPrice + "$"));
+                    player.sendMessage(color("&aGiao dịch thành công! Bạn đã bán &f" + amount + "x " + material.name() + " &anhận được &e" + sellPrice + "$"));
 
                     double newBuy = round(Math.max(minPrice, buyPrice - change));
                     double newSell = round(Math.max(minPrice, sellPrice - change));
