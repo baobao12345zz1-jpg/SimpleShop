@@ -5,9 +5,9 @@
 
     <groupId>com.example</groupId>
     <artifactId>SimpleShop</artifactId>
-    <version>1.0</version>
+    <version>1.1</version>
     <name>SimpleShop - Cửa hàng biến động giá</name>
-    <description>Plugin cửa hàng vật phẩm Minecraft với hệ thống giá mua và bán tự điều chỉnh.</description>
+    <description>Plugin cửa hàng Minecraft hỗ trợ vật phẩm vanilla và ItemsAdder.</description>
 
     <properties>
         <java.version>17</java.version>
@@ -19,23 +19,25 @@
             <id>spigot-repo</id>
             <url>https://hub.spigotmc.org/nexus/content/repositories/snapshots/</url>
         </repository>
-        <repository>
-            <id>jitpack.io</id>
-            <url>https://jitpack.io</url>
-        </repository>
     </repositories>
 
     <dependencies>
         <dependency>
             <groupId>org.spigotmc</groupId>
             <artifactId>spigot-api</artifactId>
-            <version>1.20.4-R0.1-SNAPSHOT</version>
+            <version>1.21.11-R0.1-SNAPSHOT</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
             <groupId>com.github.MilkBowl</groupId>
             <artifactId>VaultAPI</artifactId>
             <version>1.7</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>beer.devs</groupId>
+            <artifactId>itemsadder-api</artifactId>
+            <version>4.0.18-beta-10</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
@@ -45,10 +47,9 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.11.0</version>
+                <version>3.13.0</version>
                 <configuration>
-                    <source>${java.version}</source>
-                    <target>${java.version}</target>
+                    <release>${java.version}</release>
                 </configuration>
             </plugin>
         </plugins>
